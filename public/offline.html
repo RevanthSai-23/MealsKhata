@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#12505E" />
+<title>You are offline · MessKhata</title>
+<style>
+  :root { color-scheme: light dark; --bg:#F7F3EC; --fg:#14201F; --muted:#5B6866; --card:#fff; --primary:#12505E; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0D1416; --fg:#EEF3F2; --muted:#9BABA9; --card:#152023; --primary:#5DC0CF; } }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100dvh; display:grid; place-items:center; padding:24px; background:var(--bg); color:var(--fg);
+         font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 380px; text-align:center; background:var(--card); border-radius:28px; padding:32px 24px; box-shadow:0 20px 50px -30px rgb(0 0 0 / .35); }
+  img { width:72px; height:72px; border-radius:20px; }
+  h1 { font-size:26px; line-height:1.15; margin:18px 0 8px; letter-spacing:-.02em; }
+  p { color:var(--muted); margin:0 0 22px; }
+  button { font:inherit; font-weight:700; height:48px; padding:0 22px; border:0; border-radius:16px; background:var(--primary); color:var(--bg); cursor:pointer; }
+</style>
+</head>
+<body>
+<main>
+  <img src="/icons/icon-192.png" alt="" />
+  <h1>No internet right now</h1>
+  <p>MessKhata needs the internet to show your latest meals and payments. Nothing you saved is lost.</p>
+  <button type="button" onclick="location.reload()">Try again</button>
+</main>
+</body>
+</html>

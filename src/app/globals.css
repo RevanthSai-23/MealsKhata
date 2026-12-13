@@ -1,0 +1,210 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* Design system: design-system/messkhata/MASTER.md (Palette B, Peacock & Turmeric) */
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-figtree);
+  --font-heading: var(--font-bricolage);
+  --font-display: var(--font-bricolage);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-card-2: var(--card-2);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-turmeric: var(--turmeric);
+  --color-turmeric-soft: var(--turmeric-soft);
+  --color-on-turmeric: var(--on-turmeric);
+  --color-paid: var(--paid);
+  --color-paid-soft: var(--paid-soft);
+  --color-unpaid: var(--unpaid);
+  --color-unpaid-soft: var(--unpaid-soft);
+  --color-paused: var(--paused);
+  --color-paused-soft: var(--paused-soft);
+  --color-veg: var(--veg);
+  --color-nonveg: var(--nonveg);
+
+  --color-chart-1: var(--primary);
+  --color-chart-2: var(--turmeric);
+  --color-chart-3: var(--paid);
+  --color-chart-4: var(--unpaid);
+  --color-chart-5: var(--paused);
+
+  --color-sidebar: var(--card);
+  --color-sidebar-foreground: var(--foreground);
+  --color-sidebar-primary: var(--primary);
+  --color-sidebar-primary-foreground: var(--primary-foreground);
+  --color-sidebar-accent: var(--primary-soft);
+  --color-sidebar-accent-foreground: var(--primary);
+  --color-sidebar-border: var(--border);
+  --color-sidebar-ring: var(--ring);
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+  --radius-2xl: 26px;
+  --radius-3xl: 30px;
+  --radius-4xl: 36px;
+
+  --shadow-card: var(--shadow-card);
+  --shadow-float: var(--shadow-float);
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  --radius: 18px;
+  --background: #F7F3EC;
+  --foreground: #16242A;
+  --card: #FFFFFF;
+  --card-2: #FAF7F2;
+  --card-foreground: #16242A;
+  --popover: #FFFFFF;
+  --popover-foreground: #16242A;
+  --primary: #12505E;
+  --primary-foreground: #FFFFFF;
+  --primary-soft: #E2EDEE;
+  --secondary: #F1ECE3;
+  --secondary-foreground: #16242A;
+  --muted: #F1ECE3;
+  --muted-foreground: #56636A;
+  --faint: #9AA3A6;
+  --accent: #E2EDEE;
+  --accent-foreground: #12505E;
+  --destructive: #C2352B;
+  --border: #E8E1D4;
+  --input: #E3DBCC;
+  --ring: #12505E;
+
+  --turmeric: #E0A21B;
+  --turmeric-soft: #FAEFD3;
+  --on-turmeric: #261800;
+  --paid: #17703F;
+  --paid-soft: #E2F1E6;
+  --unpaid: #C2352B;
+  --unpaid-soft: #FBE6E2;
+  --paused: #A15C07;
+  --paused-soft: #FAEBD5;
+  --veg: #1E8A3E;
+  --nonveg: #8E3B1F;
+
+  --glass: rgb(255 255 255 / 0.72);
+  --shadow-card: 0 1px 1px rgb(22 36 42 / 0.03), 0 2px 6px rgb(22 36 42 / 0.04), 0 16px 32px -18px rgb(22 36 42 / 0.18);
+  --shadow-float: 0 20px 40px -20px rgb(8 20 24 / 0.5);
+  --avatar-l: 90%;
+  --avatar-fg: 28%;
+}
+
+.dark {
+  --background: #0D1416;
+  --foreground: #EEF1EE;
+  --card: #152024;
+  --card-2: #121C1F;
+  --card-foreground: #EEF1EE;
+  --popover: #152024;
+  --popover-foreground: #EEF1EE;
+  --primary: #5DC0CF;
+  --primary-foreground: #062026;
+  --primary-soft: #143238;
+  --secondary: #111B1E;
+  --secondary-foreground: #EEF1EE;
+  --muted: #111B1E;
+  --muted-foreground: #A2B0B4;
+  --faint: #5F6E73;
+  --accent: #143238;
+  --accent-foreground: #5DC0CF;
+  --destructive: #F2766A;
+  --border: #22323A;
+  --input: #2A3C44;
+  --ring: #5DC0CF;
+
+  --turmeric: #F0B53A;
+  --turmeric-soft: #352A10;
+  --on-turmeric: #261800;
+  --paid: #5FCB8A;
+  --paid-soft: #13301F;
+  --unpaid: #F2766A;
+  --unpaid-soft: #3A1B18;
+  --paused: #F0A94B;
+  --paused-soft: #35250E;
+  --veg: #4CC46E;
+  --nonveg: #E0805C;
+
+  --glass: rgb(21 32 36 / 0.72);
+  --shadow-card: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 16px 32px -18px rgb(0 0 0 / 0.8);
+  --shadow-float: 0 20px 40px -20px rgb(0 0 0 / 0.7);
+  --avatar-l: 24%;
+  --avatar-fg: 82%;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  /* A grid without grid-cols-* gets one column that may shrink, so long content (a big input,
+     a scrolling chip row, a long name) can never push the page wider than the phone screen.
+     Any grid-cols-* utility still wins, because utilities come after base. */
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  html {
+    @apply font-sans;
+    -webkit-text-size-adjust: 100%;
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    transition: background-color 0.35s;
+  }
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .pt-safe {
+    padding-top: env(safe-area-inset-top);
+  }
+}
