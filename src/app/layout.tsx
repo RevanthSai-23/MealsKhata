@@ -31,7 +31,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="min-h-dvh">
+      {/* suppressHydrationWarning: browser extensions (e.g. ColorZilla adds cz-shortcut-listen) change <body> before React loads. Only affects this one element. */}
+      <body className="min-h-dvh" suppressHydrationWarning>
         {children}
         <ServiceWorkerRegister />
       </body>

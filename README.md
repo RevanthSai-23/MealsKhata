@@ -57,10 +57,27 @@ npm test           # unit tests
 npm run build      # production build
 ```
 
+## Shareable demo
+
+`npm run demo` builds `demo/dist/index.html`: one file that runs the real app screens in the browser with sample data, no sign-in and no server. It reuses the real pages, actions and components; only the database, sign-in and page routing are swapped for in-browser stand-ins (`demo/src`). Changes made in the demo stay in that browser tab until it is reloaded.
+
+The demo needs no Supabase keys: `npm run demo` builds with placeholder values, and the demo never talks to Supabase.
+
+### Live demo on Cloudflare
+
+`wrangler.jsonc` serves `demo/dist` as a static site (the Worker `messkhata-demo`). With the GitHub repo connected in Cloudflare (Workers & Pages > Create > Import a repository), use:
+
+- Build command: `npm run demo`
+- Deploy command: `npx wrangler deploy`
+- No environment variables
+
+Every push to `main` then rebuilds and redeploys the demo. From this computer, `npm run deploy:demo` does the same in one step.
+
 ## Folders
 
 - `src/app`: pages and server actions
 - `src/components`: screens and UI pieces
 - `src/lib`: dates, meals, money, WhatsApp, data loading and validation
 - `supabase`: database migration, seed and RLS tests
+- `demo`: the shareable single-file demo
 - `design-system`: design notes and the clickable prototype (not part of the app)
