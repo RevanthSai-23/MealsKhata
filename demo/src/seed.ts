@@ -19,7 +19,7 @@ export function seedDemo() {
     {
       id: ownerId,
       mess_name: "Amaravati Mess",
-      owner_name: "Revanth",
+      owner_name: "",
       phone: null,
       pause_cutoff_time: "10:00:00",
       reminder_template: "Hi {name}, this is {messName}. Your mess payment of AED {amount} for {month} is pending. Thank you!",

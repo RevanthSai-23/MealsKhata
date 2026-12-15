@@ -46,7 +46,7 @@ function Sidebar({ messName, ownerName, pathname, unpaidCount }: { messName: str
         <Monogram letter={messName[0] ?? "M"} size={44} draw={false} />
         <span className="hidden min-w-0 lg:block">
           <span className="block truncate font-display text-lg leading-tight font-bold tracking-tight">{messName}</span>
-          <span className="block truncate text-sm font-semibold text-muted-foreground">{ownerName}</span>
+          {ownerName ? <span className="block truncate text-sm font-semibold text-muted-foreground">{ownerName}</span> : null}
         </span>
       </Link>
 

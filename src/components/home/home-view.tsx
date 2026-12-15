@@ -39,10 +39,17 @@ export function HomeView({ d, ownerName, messName, greeting }: Props) {
           <p className="text-sm font-extrabold tracking-wide text-muted-foreground uppercase">{messName}</p>
           <h1 className="mt-1 font-display text-[40px] leading-[0.98] font-bold tracking-[-0.04em] md:text-[52px]">
             {words.map((w, i) => (
-              <motion.span key={w} className="mr-[0.22em] inline-block" {...blurIn(i)}>{w}</motion.span>
+              <motion.span key={w} className="mr-[0.22em] inline-block" {...blurIn(i)}>
+                {w}
+                {!first && i === words.length - 1 ? "." : null}
+              </motion.span>
             ))}
-            <br />
-            <motion.span className="inline-block text-primary" {...blurIn(words.length)}>{first}.</motion.span>
+            {first ? (
+              <>
+                <br />
+                <motion.span className="inline-block text-primary" {...blurIn(words.length)}>{first}.</motion.span>
+              </>
+            ) : null}
           </h1>
         </div>
         <ThemeToggle className="grid size-12 shrink-0 place-items-center rounded-full border border-border bg-card text-muted-foreground shadow-[var(--shadow-card)] md:hidden" />
